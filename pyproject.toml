@@ -27,6 +27,9 @@ target-version = "py311"
 # Set the maximum line length (FastAPI/Black standard is usually 88 or 100)
 line-length = 88
 
+extend-exclude = ["migrations"]
+force-exclude = true
+
 [tool.ruff.lint]
 # Core rules for a robust FastAPI project
 select = [
